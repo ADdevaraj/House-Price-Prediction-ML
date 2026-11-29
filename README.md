@@ -97,7 +97,7 @@ House-Price-Prediction-ML/
 **Step 1: Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://house-price-prediction-2026-vandhana.streamlit.app/
 ```
 
 **Step 2: Install dependencies**
